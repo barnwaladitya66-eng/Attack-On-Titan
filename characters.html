@@ -3,7 +3,16 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Personnel Dossiers & Characters | Attack on Titan Compendium</title>
+  <title>Personnel Dossiers &amp; Characters | Attack on Titan Compendium</title>
+  <meta name="description" content="Browse classified Attack on Titan character dossiers: Survey Corps Scouts, Eren Yeager, Levi Ackerman, Mikasa, Marley Warriors, Yeagerists, and the Royal Family.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://attack-on-titan-compendium.vercel.app/characters.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Personnel Dossiers &amp; Characters | Attack on Titan Compendium">
+  <meta property="og:description" content="Browse classified Attack on Titan character dossiers: Survey Corps Scouts, Eren Yeager, Levi Ackerman, Mikasa, Marley Warriors, Yeagerists, and the Royal Family.">
+  <meta property="og:url" content="https://attack-on-titan-compendium.vercel.app/characters.html">
+  <meta property="og:image" content="https://attack-on-titan-compendium.vercel.app/favicon.webp">
+  <meta property="og:image:alt" content="Attack on Titan personnel dossiers and character archive emblem">
   <!-- Favicon -->
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
   <link rel="apple-touch-icon" href="favicon.svg">
@@ -20,7 +29,7 @@
       <a href="index.html" class="brand">
         <div class="brand-emblem"></div>
         <div class="brand-text">
-          <h1>Attack on Titan</h1>
+          <div class="brand-title">Attack on Titan</div>
           <span>Classified Archive</span>
         </div>
       </a>
@@ -35,7 +44,7 @@
       </ul>
 
       <div class="nav-controls">
-        <button class="mobile-menu-btn" id="mobile-menu-btn">
+        <button class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Toggle Menu">
           <i class="fa-solid fa-bars"></i>
         </button>
       </div>
@@ -46,7 +55,7 @@
       <!-- Personnel Archives -->
       <div class="section-header reveal-on-scroll">
         <span class="section-tag"><i class="fa-solid fa-id-card-clip"></i> Military Personnel Archives</span>
-        <h2 class="section-title">Major Characters & Warriors</h2>
+        <h1 class="section-title">Major Characters &amp; Warriors</h1>
         <div class="section-divider"></div>
         <p class="section-subtitle">
           Classified tactical records of soldiers, leaders, titan shifters, and monarchs from both Paradis Island and the Marleyan Empire.
@@ -65,6 +74,7 @@
       </div>
 
       <!-- Characters Grid -->
+      <h2 class="sr-only">Classified Soldier, Warrior, and Royal Family Dossiers</h2>
       <div class="cards-grid" id="characters-grid">
         <!-- Rendered dynamically by app.js with scroll trigger animations -->
       </div>
@@ -77,7 +87,7 @@
           <div class="brand" style="margin-bottom: 1rem;">
             <div class="brand-emblem"></div>
             <div class="brand-text">
-              <h1>Attack on Titan</h1>
+              <div class="brand-title">Attack on Titan</div>
               <span>Compendium</span>
             </div>
           </div>

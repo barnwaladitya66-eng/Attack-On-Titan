@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://attack-on-titan-compendium.vercel.app/sitemap.xml
